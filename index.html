@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Grand-Prix Software</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="content">
+    <div id="titleContainer">
+      <p id="title">Grand-Prix Software</p>
+    </div>
+
+    <div id="loading">
+      <i>The page is still loading. Please be patient.</i>
+    </div>
+
+    <div id="main">
+
+    </div>
+
+    <div id="overlay" style="display:none;">
+      <div id="overlay-content">
+        <span id="overlay-close">&times;</span>
+        <div id="overlay-body"></div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <i>© Ivo Kroon, 2025.</i>
+  </footer>
+</div>
+
+<!-- JS PDF for creating the PDF output -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+
+
+<!-- Main scripts start here -->
+<script src="js/utils.js"></script>
+
+<script src="js/rating list.js"></script>
+
+<script src="js/models/participant.js"></script>
+<script src="js/models/groups.js"></script>
+
+<script src="js/logic/pairings.js"></script>
+
+<script src="js/state/participantManager.js"></script>
+<script src="js/state/groupAllocator.js"></script>
+<script src="js/state/groupCoordinator.js"></script>
+
+<script src="js/data/ratingLookup.js"></script>
+<script src="js/data/import.js"></script>
+<script src="js/data/localStorage.js"></script>
+<script src="js/data/exportPDF.js"></script>
+
+<!-- <script src="js/saveManager.js"></script> -->
+
+<script src="js/ui/emptyPage.js"></script>
+<script src="js/ui/overlay.js"></script>
+<script src="js/ui/buttons.js"></script>
+<script src="js/ui/groups.js"></script>
+<script src="js/ui/breakpoint.js"></script>
+<script src="js/ui/participantForm.js"></script>
+<script src="js/ui/participant.js"></script>
+<script src="js/ui/render.js"></script>
+
+<script src="js/main.js"></script>
+
+
+<!-- Testing scripts go here -->
+<script src="tests/test-utils.js"></script>
+<script src="tests/fixtures.js"></script>
+<script src="tests/factories.js"></script>
+
+<script src="tests/utils.test.js"></script>
+
+<script src="tests/models/participant.test.js"></script>
+<script src="tests/models/groups.test.js"></script>
+
+<script src="tests/state/participantManager.test.js"></script>
+<script src="tests/state/groupAllocator.test.js"></script>
+<script src="tests/state/groupCoordinator.test.js"></script>
+
+<script src="tests/logic/pairing.test.js"></script>
+
+<script src="tests/data/ratingLookup.test.js"></script>
+<script src="tests/data/import.test.js"></script>
+<script src="tests/data/localStorage.test.js"></script>
+<script src="tests/data/exportPDF.test.js"></script>
+
+<!-- <script src="tests/groupParticipantManager.test.js"></script> -->
+<!-- <script src="tests/groupSizeMap.test.js"></script> -->
+<!-- <script src="tests/groupAllocator.test.js"></script> -->
+
+<!-- <script src="tests/load.test.js"></script> -->
+
+<!-- <script src="tests/render.test.js"></script> -->
+<!-- <script src="tests/overlay.test.js"></script> -->
+
+<script src="tests/main.js"></script>
+
+</body>
+</html>
